@@ -19,7 +19,7 @@
 
 [tool.poetry.dependencies]
   # Python version
-  python = ">=3.9,<3.13"
+  python = ">=3.12,<4.0.0"
   # General dependencies
   humanize = "^4.8.0"
   loguru = "^0.7.1"
